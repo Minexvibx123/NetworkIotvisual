@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+
+# Lokale Live-Daten und reale Netzwerk-Scans enthalten private Geräteinfos
+shelly_live_state.json
+shelly_netzwerk.html
+shelly_netzwerk.json
